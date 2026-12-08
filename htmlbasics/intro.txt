@@ -1,0 +1,64 @@
+WEB Browsers take a html, css or a js and render them into a website. 
+a website cannot be made using just a CSS or a JavaScript file. But it can be made using just an HTML file
+HTML - Defines the content an dthe structure of a website.
+
+HTML - HyperText( ) Markup language.
+
+HYPERTEXT - PIECES OF TEXT WHICH CAN LINK TO OTHER DOCUMENTS IN THE WEBSITE.(these pieces of text are the foundation of how html works) 
+     MARKUP - ( if you look at the English language, we often see little bits that function very similar to markup like these double quotes.The presence of these quotation marks is what tells a reader that this part is a quotation.And as you'll find, this is going to be really similar to what you see in the editor's review of manuscript.So used to mark them up and show different things, such as, for example, which parts need to be boldby adding a squiggly line underneath it, and which parts need to be underlined by adding a straight line
+                through it.So how do you do markup with HTML? Well, it's done through what's called HTML tags.)
+
+<!DOCTYPE html> : tells the browser the html version in which the file was written.   
+
+An HTML boilerplate is a basic, reusable template of code that provides the essential starting structure for any new web project.
+It acts as the foundational "skeleton" of a webpage, 
+ensuring it is correctly interpreted by web browsers and adheres to industry standards for compatibility, accessibility, 
+and performance.
+
+The meta  tag in HTML is used to provide metadata (information about the webpage) to browsers and search engines. 
+This information is **not displayed on the webpage**, but it helps browsers understand how to handle the page.
+
+Main Purposes of the meta Tag
+
+1. Specify Character Encoding
+
+   Tells the browser which character set the page uses :
+   <meta charset="UTF-8">
+
+2. Control Page Description for Search Engines
+
+   * Provides a short description of the webpage for SEO.
+
+   html
+   <meta name="description" content="This is a tutorial website for learning HTML.">
+   
+
+3. Define Keywords for Search Engines
+
+   Helps search engines understand the page content :
+   <meta name="keywords" content="HTML, CSS, Web Development">
+
+4.Set Viewport for Responsive Design
+
+   Ensures the webpage displays properly on mobile devices :
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+5.Auto Refresh or Redirect a Page
+
+   
+   <meta http-equiv="refresh" content="5">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="HTML learning page">
+  <meta name="keywords" content="HTML, CSS, Web">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+In simple terms:
+
+The meta tag provides information about the webpage to browsers and search engines to help them display and index the page correctly.
+
+
+WEB HOSTING : basically the process of making your websites available anywhere on the Internet.
+

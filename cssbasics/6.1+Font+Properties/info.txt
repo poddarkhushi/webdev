@@ -1,0 +1,559 @@
+
+
+## 1. Font Color
+
+The **`color` property** is used to set the text color.
+
+```css
+p{
+  color: red;
+}
+```
+
+---
+
+# 2. Font Size (`font-size`)
+
+The **font-size property** controls how large the text appears.
+
+```css
+p{
+  font-size: 20px;
+}
+```
+
+---
+
+## Font Size Units
+
+### 1. Pixels (`px`)
+
+* **1px = 1/96 inch**
+* Approximately **0.26 mm**
+* Static size (does not depend on parent elements)
+
+Example:
+
+```css
+p{
+  font-size: 20px;
+}
+```
+
+---
+
+### 2. Points (`pt`)
+
+* **1pt = 1/72 inch**
+* Approximately **0.35 mm**
+* Commonly used in **Word documents**
+
+Example:
+
+```css
+p{
+  font-size: 12pt;
+}
+```
+
+Example comparison:
+
+* **12pt in CSS ≈ 12pt in Word**
+
+---
+
+### 3. Em (`em`)
+
+Pronounced **“m”**.
+
+* **1em = size of parent element**
+* Relative unit
+* Based on **parent element font size**
+
+Example:
+\
+
+```css
+body{
+  font-size: 20px;
+}
+
+h1{
+  font-size: 1em;
+}
+```
+
+Result:
+
+```
+h1 = 20px
+```
+
+Example:
+
+```css
+h1{
+  font-size: 2em;
+}
+```
+
+Result:
+
+```
+2 × parent size = 40px
+```
+
+So **em is relative to the parent element**.
+
+---
+
+### 4. Rem (`rem`)
+
+* **Relative to the root element**
+* Root = **`html` element**
+* More consistent than `em`
+
+Example:
+
+```css
+html{
+  font-size: 20px;
+}
+
+p{
+  font-size: 2rem;
+}
+```
+
+Result:
+
+```
+2 × root size = 40px
+```
+
+---
+
+## Difference Between `em` and `rem`
+
+### Example Structure
+
+```
+html
+ └── body
+      └── footer
+           └── h2
+```
+
+### Using `em`
+
+```css
+footer{
+  font-size: 20px;
+}
+
+h2{
+  font-size: 2em;
+}
+```
+
+Result:
+
+```
+2 × 20px = 40px
+```
+
+If footer changes:
+
+```css
+footer{
+  font-size: 80px;
+}
+```
+
+Then:
+
+```
+h2 = 2 × 80 = 160px
+```
+
+So **em depends on parent size**.
+
+---
+
+### Using `rem`
+
+```css
+h2{
+  font-size: 2rem;
+}
+```
+
+Changing footer size **does NOT affect h2**.
+
+Only root affects it:
+
+```css
+html{
+  font-size: 90px;
+}
+```
+
+Then `2rem` becomes:
+
+```
+2 × 90px
+```
+
+---
+
+## Recommendation
+
+Use **`rem`** because:
+
+* More consistent
+* Easier to manage
+* Not affected by nested parent elements
+
+---
+
+# Other Font Size Methods
+
+### Named Sizes
+
+```css
+p{
+  font-size: large;
+}
+```
+
+Examples:
+
+```
+small
+medium
+large
+x-large
+xx-large
+```
+
+---
+
+# 3. Font Weight (`font-weight`)
+
+Controls **how bold or light text appears**.
+
+### Keywords
+
+```css
+p{
+  font-weight: normal;
+}
+```
+
+```css
+p{
+  font-weight: bold;
+}
+```
+
+---
+
+### Relative Weight
+
+```css
+p{
+  font-weight: lighter;
+}
+```
+
+```css
+p{
+  font-weight: bolder;
+}
+```
+
+---
+
+### Numeric Values
+
+Range:
+
+```
+100 → very thin
+900 → very bold
+```
+
+Example:
+
+```css
+p{
+  font-weight: 900;
+}
+```
+
+---
+
+# 4. Font Family (`font-family`)
+
+Defines the **typeface of text**.
+
+Example:
+
+```css
+p{
+  font-family: Helvetica, sans-serif;
+}
+```
+
+Explanation:
+
+* `Helvetica` → specific font
+* `sans-serif` → backup generic font
+
+If the user **doesn't have Helvetica**, the browser uses **sans-serif**.
+
+---
+
+## Fonts with Multiple Words
+
+Use **quotes**.
+
+Example:
+
+```css
+p{
+  font-family: "Times New Roman", serif;
+}
+```
+
+---
+
+# Types of Generic Fonts
+
+### 1. Serif
+
+Fonts with **small decorative feet**.
+
+Example:
+
+```
+Times New Roman
+```
+
+---
+
+### 2. Sans-serif
+
+Fonts **without decorative edges**.
+
+Example:
+
+```
+Arial
+Helvetica
+```
+
+---
+
+### 3. Cursive
+
+Handwritten-style fonts.
+
+---
+
+### 4. Monospace
+
+Every letter has **same width**.
+
+Example:
+
+```
+Code fonts
+Typewriter fonts
+```
+
+---
+
+### 5. Fantasy
+
+Decorative or artistic fonts.
+
+---
+
+# Using Custom Fonts (Google Fonts)
+
+Website:
+
+```
+fonts.google.com
+```
+
+Steps:
+
+1. Go to **Google Fonts**
+2. Choose a font
+3. Select desired **font weight**
+4. Copy the **link**
+5. Paste it inside the **head section**
+
+Example:
+
+```html
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Caveat&display=swap" rel="stylesheet">
+```
+
+⚠ Important:
+The **link must be inside `<head>` but outside `<style>`**.
+
+---
+
+## Apply the Font
+
+```css
+h1{
+  font-family: "Caveat", cursive;
+}
+```
+
+---
+
+# Text Alignment (`text-align`)
+
+Controls **horizontal alignment of text**.
+
+### Center
+
+```css
+p{
+  text-align: center;
+}
+```
+
+### Left
+
+```css
+p{
+  text-align: left;
+}
+```
+
+### Right
+
+```css
+p{
+  text-align: right;
+}
+```
+
+---
+
+### Start and End
+
+More flexible alignment.
+
+```
+start → beginning of text direction
+end → end of text direction
+```
+
+Example:
+
+```css
+p{
+  text-align: start;
+}
+```
+
+For English:
+
+```
+start = left
+end = right
+```
+
+For languages like Arabic:
+
+```
+start = right
+end = left
+```
+
+---
+
+# Root Element
+
+The **root element of HTML is `html`**.
+
+Example:
+
+```css
+html{
+  font-size: 30px;
+}
+```
+
+All `rem` sizes are based on this.
+
+Example:
+
+```css
+p{
+  font-size: 2rem;
+}
+```
+
+Result:
+
+```
+2 × root size
+```
+
+---
+
+# Important Best Practices
+
+✔ Prefer **rem over em**
+✔ Always include **backup fonts**
+✔ Put **Google Font links inside `<head>`**
+✔ Use quotes for **font names with spaces**
+
+---
+
+# Example Summary Code
+
+```html
+<head>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Caveat&display=swap" rel="stylesheet">
+
+<style>
+
+html{
+  font-size:30px;
+}
+
+h1{
+  color: coral;
+  font-family: "Caveat", cursive;
+  font-weight: 900;
+}
+
+p{
+  font-size: 2rem;
+  text-align: right;
+}
+
+</style>
+
+</head>
+```
+
+---
+
+If you want, I can also make a **1-page ultra-short cheat sheet of all CSS font properties** that helps **memorize everything in under 2 minutes before an exam.**

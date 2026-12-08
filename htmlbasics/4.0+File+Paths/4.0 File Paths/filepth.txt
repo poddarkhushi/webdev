@@ -1,0 +1,60 @@
+./ (dot slash)
+
+. means current directory
+So ./ means “in this current folder”
+When you run:
+./program
+you are telling the system:
+Run the file named program that is in my current directory
+This is needed because, by default, the system does not search the current directory for executables unless you explicitly specify ./
+
+---
+../ (dot dot slash)
+
+.. means parent directory (one level up)
+
+ So:
+../file.txt
+
+means:
+
+Go to the folder one level above the current directory and find `file.txt` there
+
+---
+
+### 🔁 Simple Folder Example
+
+Imagine this structure:
+
+home/
+ └── user/
+      ├── project/
+      │     └── main.c
+      └── notes.txt
+
+
+If you are inside `project/`:
+
+ `./main.c` → refers to main.c inside project
+ `../notes.txt` → refers to notes.txt in user
+
+---
+
+### 🔥 Quick Comparison
+
+| Symbol | Meaning           | Refers to    |
+| ------ | ----------------- | ------------ |
+| `./`   | Current directory | same folder  |
+| `../`  | Parent directory  | one level up |
+
+---
+
+Easy way to remember
+
+. → me (current place)
+.. → my parent (one level up)
+
+---
+
+If you want, I can give you a few practice terminal commands so you can try it yourself 
+ 

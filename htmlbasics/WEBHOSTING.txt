@@ -1,0 +1,340 @@
+1.What is Web Hosting?
+Web hosting is a service that allows individuals or organizations to store their website files 
+on a server so that the website can be accessed on the internet.
+
+When someone enters your website’s domain name, the browser connects to the hosting server and loads the website files.
+Example:
+If you create a website, the files (HTML, CSS, images, databases) are stored on a web hosting server 
+so people can access them online.
+
+2. How Web Hosting Works 
+
+Basic process:
+
+1. You create a website (HTML, CSS, JS, etc.).
+2. You purchase a domain name(example: mywebsite.com).
+3. You buy hosting from a hosting provider.
+4. Your website files are uploaded to the hosting server.
+5. When a user types the domain in a browser:
+
+   DNS finds the server
+   Server sends website files
+   Browser displays the webpage.
+
+3. Key Components of Web Hosting
+
+Server : A server is a powerful computer that stores and delivers website files to users.
+
+Domain Name : A domain name is the address of your website.
+Example:
+www.google.com
+www.amazon.com
+
+DNS (Domain Name System) : DNS translates a domain name into an IP address.
+Example:
+google.com → 142.250.183.14
+
+Bandwidth : Bandwidth is the amount of data that can be transferred between the server and users.
+More visitors = more bandwidth needed.
+
+Storage : Space on the server to store ::
+* Website files
+* Images
+* Databases
+* Videos
+
+4. Types of Web Hosting
+
+1. Shared Hosting : Many websites share one server.
+
+✔ Cheap
+✔ Easy for beginners
+❌ Slower performance
+
+Example providers:
+* Bluehost
+* Hostinger
+* GoDaddy
+
+Best for:
+
+* Small websites
+* Blogs
+* Students
+
+2. VPS Hosting (Virtual Private Server)
+
+One server is divided into virtual servers.
+
+✔ Better performance
+✔ More control
+✔ Moderate price
+
+Best for:
+
+* Growing websites
+* Medium traffic sites
+
+
+3. Dedicated Hosting
+
+A complete server is dedicated to one website.
+
+✔ Very fast
+✔ Full control
+❌ Expensive
+
+Best for:
+
+* Large companies
+* High traffic websites
+
+4. Cloud Hosting ☁️
+
+Website runs on multiple servers in the cloud.
+[type of web hosting where a website is hosted on multiple interconnected servers
+ (cloud servers) instead of a single physical server.]
+
+✔ Highly scalable
+✔ Very reliable
+✔ Pay for usage
+
+Examples:
+* AWS
+* Google Cloud
+* Microsoft Azure
+
+5. Web Hosting Providers
+
+Popular hosting companies:
+* Bluehost
+* Hostinger
+* GoDaddy
+* SiteGround
+* DreamHost
+* AWS
+* Google Cloud
+
+They provide:
+
+* Servers
+* Storage
+* Security
+* Technical support
+
+# 6. Control Panel
+
+A **control panel** helps manage hosting easily.
+
+Examples:
+
+### cPanel
+
+Most popular control panel.
+
+Used for:
+
+* File management
+* Email accounts
+* Databases
+* Domain management
+
+### Plesk
+
+Another hosting management panel.
+
+---
+
+# 7. Uploading a Website
+
+Ways to upload a website to hosting:
+
+1. **File Manager**
+2. **FTP (File Transfer Protocol)**
+3. **Git deployment**
+4. **CMS installation**
+
+FTP tools:
+
+* FileZilla
+* WinSCP
+
+---
+
+# 8. Databases in Web Hosting
+
+Dynamic websites use databases.
+
+Common databases:
+
+* MySQL
+* PostgreSQL
+* MongoDB
+
+Example websites using databases:
+
+* E-commerce
+* Social media
+* Blogs
+
+---
+
+# 9. Security in Web Hosting 🔒
+
+Important security features:
+
+### SSL Certificate
+
+Encrypts communication.
+
+Example:
+
+```
+https://example.com
+```
+
+### Firewall
+
+Blocks malicious traffic.
+
+### Malware scanning
+
+Detects harmful files.
+
+### Backups
+
+Restores website if data is lost.
+
+---
+
+# 10. Email Hosting
+
+Hosting providers also allow creating email accounts.
+
+Example:
+
+```
+info@company.com
+support@company.com
+```
+
+---
+
+# 11. Website Deployment
+
+Deployment means **making the website live on the internet**.
+
+Steps:
+
+1. Buy domain
+2. Buy hosting
+3. Connect domain with hosting
+4. Upload files
+5. Configure database
+6. Launch website
+
+---
+
+# 12. Content Management Systems (CMS)
+
+CMS allows creating websites **without coding**.
+
+Popular CMS:
+
+* WordPress
+* Joomla
+* Drupal
+
+WordPress powers **40%+ of websites**.
+
+---
+
+# 13. Important Hosting Terms
+
+### Uptime
+
+Time the server is running.
+
+Good hosting = **99.9% uptime**
+
+### Latency
+
+Delay in server response.
+
+### Scalability
+
+Ability to handle more traffic.
+
+### CDN (Content Delivery Network)
+
+Stores copies of website data on servers worldwide for faster loading.
+
+Example:
+
+* Cloudflare
+
+---
+
+# 14. Cost of Web Hosting 💰
+
+Typical price ranges:
+
+| Hosting Type      | Price            |
+| ----------------- | ---------------- |
+| Shared Hosting    | $2 – $10/month   |
+| VPS Hosting       | $20 – $80/month  |
+| Dedicated Hosting | $80 – $500/month |
+| Cloud Hosting     | Pay per usage    |
+
+---
+
+# 15. Example of Hosting Setup
+
+Example:
+
+Domain:
+
+```
+mywebsite.com
+```
+
+Hosting Provider:
+
+```
+Hostinger
+```
+
+Files stored on server:
+
+```
+index.html
+style.css
+images/
+database
+```
+
+When user visits:
+
+```
+mywebsite.com
+```
+
+The server sends these files to the browser.
+
+---
+
+💡 **Simple Definition (For Exams):**
+**Web hosting is a service that stores website files on a server and makes the website accessible on the internet through a domain name.**
+
+---
+
+If you want, I can also explain these **exam-important topics related to web hosting**:
+
+* Domain vs Hosting
+* DNS in detail
+* Steps to host a website
+* Shared vs VPS vs Cloud hosting
+* Static vs Dynamic websites
+* CDN explained
+
+(These are **very common exam questions**.)

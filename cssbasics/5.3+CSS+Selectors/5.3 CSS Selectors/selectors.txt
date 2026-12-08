@@ -1,0 +1,182 @@
+class selectors:
+
+A class selector in CSS is used to style HTML elements that have a specific class attribute.
+
+syntax:
+.classname {
+  property: value;
+}
+Example
+
+<p class="blueText">This is a paragraph.</p>
+<h1 class="blueText">This is a heading.</h1>
+
+.blueText {
+  color: blue;
+}
+
+Important Characteristics : 
+
+1.Reusable: The same class can be used on multiple elements.
+2.Multiple classes can be used on one element.
+  Ex:  <p class="redText bigText">Hello</p>
+3.Defined using class attribute in HTML
+<h1 class="title">Welcome</h1>
+
+Example with Internal CSS
+
+html
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.highlight {
+  background-color: yellow;
+}
+</style>
+</head>
+
+<body>
+
+<p class="highlight">This is highlighted text.</p>
+<h2 class="highlight">This heading is also highlighted.</h2>
+
+</body>
+</html>
+
+
+## Class vs ID (important for exams)
+
+| Feature  | Class             | ID          |
+| -------- | ----------------- | ----------- |
+| Symbol   | `.`               | `#`         |
+| Reusable | Yes               | No (unique) |
+| Used for | Multiple elements | One element |
+
+Example:
+css
+.myClass { color: blue; }
+#myID { color: red; }
+
+A class selector in CSS is used to select and style multiple HTML elements that share the same class attribute.
+It is defined using a dot (.) followed by the class name.
+
+ID Selectors:
+
+An ID selector is used to style one specific HTML element that has a unique id.
+
+Syntax:
+
+In CSS, an ID selector starts with a # symbol.
+'''
+#idname {
+  property: value;
+}
+'''
+Example:
+
+##HTML
+
+<h1 id="title">Welcome</h1>
+<p>This is a paragraph.</p>
+
+#### CSS
+
+
+#title {
+  color: blue;
+}
+
+### Result
+
+Only the h1 element with id="title" becomes blue.
+
+### Important Rules : 
+
+An ID should be unique (used only once in a page).
+Defined using the id attribute.
+
+
+
+Attribute Selectors:
+
+An attribute selector selects elements based on their attributes or attribute value.
+
+### Syntax
+
+element[attribute] {
+  property: value;
+}
+
+
+Example 1: Select elements with a specific attribute
+
+a[target] {
+  color: red;
+}
+
+#### HTML
+
+<a href="https://google.com" target="_blank">Google</a>
+<a href="https://example.com">Example</a>
+```
+
+Result:
+Only the link with target attribute becomes red.
+
+Example 2: Select elements with a specific attribute value
+
+```css
+input[type="text"] {
+  background-color: yellow;
+}
+```
+
+#### HTML
+
+```html
+<input type="text">
+<input type="password">
+```
+
+Result:
+Only the text input box becomes yellow.
+
+## Quick Comparison
+
+| Selector  | Symbol | Used For                          |
+| --------- | ------ | --------------------------------- |
+| Class     | `.`    | Multiple elements                 |
+| ID        | `#`    | One unique element                |
+| Attribute | `[ ]`  | Elements with specific attributes |
+
+:
+
+* **Grouping selector**
+* **Descendant selector**
+* **Child selector**
+
+Universal Selector :
+
+The universal selector is used to select all HTML elements on a webpage.
+
+Syntax
+The universal selector is represented using the asterisk *.
+
+* {
+  property: value;
+}
+
+Example
+CSS:
+* {
+  color: blue;
+}
+
+HTML:
+<h1>Hello</h1>
+<p>This is a paragraph.</p>
+<div>Example text</div>
+
+Result:
+All elements (h1, p, div, etc.) will have blue text because * selects every element.

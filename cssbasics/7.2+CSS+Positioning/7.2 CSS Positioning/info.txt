@@ -1,0 +1,220 @@
+CSS Positioning controls where an HTML element appears on the webpage. It determines how an element is placed relative to the normal document flow, its parent, or the browser window.
+
+The position property in CSS has five main values:
+
+1. static (default)
+2. relative
+3. absolute
+4. fixed
+5. sticky
+
+---
+
+# 1. position: static
+
+This is the **default positioning** for all HTML elements.
+
+* Elements appear **in the normal document flow**.
+* Properties like `top`, `bottom`, `left`, and `right` **do not work**.
+
+```css
+div {
+  position: static;
+}
+```
+
+Example:
+
+```html
+<div>Box 1</div>
+<div>Box 2</div>
+```
+
+The elements will appear **one below the other** normally.
+
+---
+
+# 2. `position: relative`
+
+The element is positioned **relative to its normal position**.
+
+You can move it using:
+
+* `top`
+* `bottom`
+* `left`
+* `right`
+
+But the **original space of the element is still reserved**.
+
+```css
+.box {
+  position: relative;
+  left: 20px;
+  top: 10px;
+}
+```
+
+Example:
+
+```html
+<div class="box">Hello</div>
+```
+
+Meaning:
+
+* Move **20px right**
+* Move **10px down**
+
+But the element’s **original spot remains empty**.
+
+---
+
+# 3. `position: absolute`
+
+The element is positioned **relative to its nearest positioned ancestor** (parent with `relative`, `absolute`, or `fixed`).
+
+If no such parent exists, it positions relative to the **entire page**.
+
+Also:
+
+* The element is **removed from normal document flow**.
+
+```css
+.parent {
+  position: relative;
+}
+
+.child {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+```
+
+Example:
+
+```html
+<div class="parent">
+  <div class="child">Hi</div>
+</div>
+```
+
+The child will appear at the **top-right corner of the parent**.
+
+---
+
+# 4. `position: fixed`
+
+The element is positioned **relative to the browser window (viewport)**.
+
+* It **stays in the same place even when scrolling**.
+
+```css
+.box {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+}
+```
+
+Example uses:
+
+* Chat buttons
+* Floating help icons
+* Sticky headers
+
+---
+
+# 5. `position: sticky`
+
+This is a **hybrid of relative and fixed**.
+
+* The element behaves **relative normally**.
+* When the page scrolls past a certain point, it becomes **fixed**.
+
+```css
+.header {
+  position: sticky;
+  top: 0;
+}
+```
+
+Common use:
+
+* **Sticky navigation bars**
+
+---
+
+# Important Properties Used with Positioning
+
+### `top`
+
+Moves the element **down from the top**
+
+```css
+top: 20px;
+```
+
+### `bottom`
+
+Moves element **up from bottom**
+
+```css
+bottom: 10px;
+```
+
+### `left`
+
+Moves element **right from left**
+
+```css
+left: 15px;
+```
+
+### `right`
+
+Moves element **left from right**
+
+```css
+right: 10px;
+
+
+# Simple Visual Example
+
+
+<div class="container">
+  <div class="box">Hello</div>
+</div>
+
+
+.container {
+  position: relative;
+  height: 200px;
+}
+
+.box {
+  position: absolute;
+  top: 50px;
+  left: 50px;
+}
+
+
+The .box will appear 50px from the top and 50px from the left of the container.
+
+
+# Quick Summary
+
+| Position | Description                                 |
+| -------- | ------------------------------------------- |
+| static   | Default position                            |
+| relative | Moves relative to itself                    |
+| absolute | Moves relative to nearest positioned parent |
+| fixed    | Stays fixed on screen                       |
+| sticky   | Switches between relative and fixed         |
+
+Simple memory trick
+
+Relative → relative to itself
+Absolute → absolute to parent
+Fixed → fixed to screen

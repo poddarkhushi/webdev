@@ -1,0 +1,57 @@
+css : Cascading style sheets  #most imp
+
+Sass: syntactically Awesome style sheet
+less: leaner css
+ 
+types of css:
+
+
+selector{
+  property:value;
+}
+
+
+1. Inline CSS #usefull for a single elemment
+Inline CSS is written inside the HTML tag using the style attribute.
+example:
+<p style="color: blue; font-size: 18px;">This is a paragraph.</p>
+
+style - name of the attribute
+"" - iske andar we add the value for the attribute ie. our css code
+
+2. Internal CSS (Embedded CSS)  #usefull for a single web page
+Internal CSS is written inside the <style> tag in the <head> section of an HTML document.
+example:
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+p {        #the style should be added to the elemnts in the p tag :: here, p - selector
+  color: red; 
+  font-size: 20px;
+}
+</style>
+</head>
+<body>
+<p>This is a paragraph.</p>
+</body>
+</html>
+
+3. External CSS   #for multipage applications
+External CSS is written in a separate .css file and linked to the HTML file.  
+Ex.
+
+style.css
+p {
+  color: green;
+  font-size: 18px;
+}
+
+index.html
+<head>
+<link rel="stylesheet" href="./style.css">  #rel : relationship, href : where its located
+</head>
+
+rel="stylesheet" → tells the browser this file contains CSS styles
+If you change it to something else, the browser won’t apply the CSS.
